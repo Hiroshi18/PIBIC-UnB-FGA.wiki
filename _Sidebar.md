@@ -34,7 +34,7 @@
 
 <h3>Apresentações</h3>
 <ul>
-     <li><a href="https://github.com/Hiroshi18/PIBIC-UnB-FGA/wiki/apresentacoes/apresentacao.rdf">Introdução ao Music Brainz</a></li>
+     <li><a href="[Project Presentation](apresentacoes/Apresentacao.pdf "Project Presentation PDF")">Introdução ao Music Brainz</a></li>
 
 </ul>
 
