@@ -34,7 +34,7 @@
 
 <h3>Apresentações</h3>
 <ul>
-     <li><a href="apresentacao1">Introdução ao Music Brainz</a></li>
+     <li><a href="https://docs.google.com/presentation/d/1B26mvAUJyGc1bhhXfk6W29qUgJas28lmqr-j3EM62gk/edit?usp=sharing">Introdução ao Music Brainz</a></li>
 
 </ul>
 
