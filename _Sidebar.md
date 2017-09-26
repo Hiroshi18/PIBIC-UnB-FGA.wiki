@@ -19,7 +19,7 @@
 
 <h3>Resumos</h3>
 <ul>
-     <li><a href="">RDF e XML</a></li>
+     <li><a href="https://github.com/Hiroshi18/PIBIC-UnB-FGA/wiki/Web-Sem%C3%A2ntica,-XML-e-RDF">RDF e XML</a></li>
      <li><a href="">Dados abertos Conectados</a></li>
      <li><a href="">OntoUML</a></li>
      <li><a href="">Music Ontology</a></li>
