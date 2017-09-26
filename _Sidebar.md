@@ -3,8 +3,6 @@
 <h3>Atas Reuniões</h3>
 <ul>
       <li><a href="https://github.com/Hiroshi18/PIBIC-UnB-FGA/wiki/Reunioes">Reuniões</a></li>
-      <li><a href="">Agendas</a></li>
-
 </ul>
 
 <h3>Referências</h3>
