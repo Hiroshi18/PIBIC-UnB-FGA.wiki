@@ -29,8 +29,17 @@
      <h5>1. 26/09 - 10/10 Aprimorar estudo sobre XML, RDF, RDFS, OWL e linked data.(Estudar também Schema.org e search.google.com)</h5>
      <h5>2. 10/10 - 24/10 Verificar possibilidades de visualização do RDF e estudar JSON.</h5>
      <h5>3. 24/10 - 14/11 Começar com testes para a visualização de dados</h5>
-     <h5>4. 14/11 - 28/11 Estudar a forma que o SIOP disponibiliza os dados</h5>
-        
+     <h5>4. 14/11 - 28/11 Estudar a forma que o SIOP disponibiliza os dados</h5>  
 <hr>
- 
+
+<h4>28/09</h4>
+<ul>
+     <li>Apresentação 28/09 </li>
+     <li>Agenda de atividades</li>
+     <h5>Verificar Jena vs Python vs Ruby</h5>  
+     <h5>Pesquisar Técnica Schema.org “Vocabulario” vs ontologia, Anotação de páginas</h5>  
+     <h5>Como o google funciona LOD/Schema.org</h5>  
+
+<hr>
+
 </ul>

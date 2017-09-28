@@ -32,8 +32,9 @@
 
 <h3>Apresentações</h3>
 <ul>
-     <li><a href="https://docs.google.com/presentation/d/1B26mvAUJyGc1bhhXfk6W29qUgJas28lmqr-j3EM62gk/edit?usp=sharing">Introdução ao Music Brainz</a></li>
-
+      <li><a href="https://docs.google.com/presentation/d/1B26mvAUJyGc1bhhXfk6W29qUgJas28lmqr-j3EM62gk/edit?usp=sharing">Introdução ao Music Brainz</a></li>
+      <li><a href="https://docs.google.com/presentation/d/10dCBiORliMfYbK1wAMMyW3u9swUoWJzlAXscIUzO0EU/edit?usp=sharing">The music Ontology e Fingerprints</a></li>
+      <li><a href="https://drive.google.com/open?id=18mDdqO91CPdIaZ0lEyIEwlKzATJYx13h4WvBNiO2RIY">Pendências</a></li>
 </ul>
 
 <hr>
