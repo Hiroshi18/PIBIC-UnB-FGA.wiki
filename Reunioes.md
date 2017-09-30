@@ -28,8 +28,9 @@
      <li>Agenda de atividades</li>
      <h5>1. 26/09 - 10/10 Aprimorar estudo sobre XML, RDF, RDFS, OWL e linked data.(Estudar também Schema.org e search.google.com)</h5>
      <h5>2. 10/10 - 24/10 Verificar possibilidades de visualização do RDF e estudar JSON.</h5>
-     <h5>3. 24/10 - 14/11 Começar com testes para a visualização de dados</h5>
-     <h5>4. 14/11 - 28/11 Estudar a forma que o SIOP disponibiliza os dados</h5>  
+     <h5>3. 24/10 - 14/11 Procurar melhores ferramentas para a visualização de dados</h5>
+     <h5>4. 14/11 - 05/12 Estudar framework escolhido para visualização de dados</h5>
+     <h5>5. 05/12 - 19/12 Estudar a forma que o SIOP disponibiliza os dados</h5>  
 <hr>
 
 <h4>28/09</h4>
