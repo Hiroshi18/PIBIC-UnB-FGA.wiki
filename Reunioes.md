@@ -55,7 +55,9 @@
 <h4>10/10</h4>
 <ul>
      <h5>Apresentação FRBR</h5>  
-     <h5>Modelos conceituais</h5>  
+     <h5>Modelos conceituais</h5>
+     <h5>Modelos Dominio X Modelos de eventos</h5>?
+     <h5>LRM X FRBR X RISM</h5>?  
 <hr>
 
 </ul>
