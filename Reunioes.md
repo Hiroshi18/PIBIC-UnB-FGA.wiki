@@ -43,4 +43,19 @@
 
 <hr>
 
+
+<h4>05/10</h4>
+<ul>
+     <li>Apresentação 05/10 </li>
+     <h5>Pesquisa Técnica Schema.org “Vocabulario” vs ontologia, Anotação de páginas</h5>  
+     <h5>Como o google funciona LOD/Schema.org</h5>  
+<hr>
+
+
+<h4>10/10</h4>
+<ul>
+     <h5>Apresentação FRBR</h5>  
+     <h5>Modelos conceituais</h5>  
+<hr>
+
 </ul>
