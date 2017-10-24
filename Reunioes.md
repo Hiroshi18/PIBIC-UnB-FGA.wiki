@@ -25,7 +25,7 @@
 <h4>26/09</h4>
 <ul>
      <li>Apresentação sobre HTML, XML e RDF</li>
-     <li>Agenda de atividades</li>
+     <li>Agenda de atividades*</li>
      <h5>1. 26/09 - 10/10 Aprimorar estudo sobre XML, RDF, RDFS, OWL e linked data.(Estudar também Schema.org e search.google.com)</h5>
      <h5>2. 10/10 - 24/10 Verificar possibilidades de visualização do RDF e estudar JSON.</h5>
      <h5>3. 24/10 - 14/11 Procurar melhores ferramentas para a visualização de dados</h5>
@@ -43,7 +43,6 @@
 
 <hr>
 
-
 <h4>05/10</h4>
 <ul>
      <li>Apresentação 05/10 </li>
@@ -51,6 +50,12 @@
      <h5>Como o google funciona LOD/Schema.org</h5>  
 <hr>
 
+<h4>10/10</h4>
+<ul>
+     <li>Discussão sobre Thejit, endpoint do SIOP e aplicação gastospublicos.com</li>
+     <li>Agenda de atividades</li>
+     <h5>Testar aplicação COGED e verificar estrutura</h5>  
+<hr>
 
 <h4>10/10</h4>
 <ul>
