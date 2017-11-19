@@ -64,22 +64,26 @@
      <h5>Modelos Dominio X Modelos de eventos</h5>?
      <h5>LRM X FRBR X RISM</h5>?  
 <hr>
+</ul>
+</ul>
+</ul>
+</ul>
 
 <h4>24/10 (Orçamento Público)</h4>
 <ul>
      <h5>Estudar o Bootstrap (Dspace)</h5>  
+</ul>
 <hr>
-
 <h4>07/11 (Orçamento Público)</h4>
 <ul>
      <h5>Apresentação dos resultados sobre bootstrap (Dspace)</h5>
      <h5>Estudar a aplicação do Guilherme (Portal LOA)</h5>
+</ul>
 <hr>
 
 <h4>14/11 (Orçamento Público)</h4>
 <ul>
      <h5>Discussão sobre possíveis visualizações</h5>
      <h5>Estudar como pode ser feita a visualização a partir da aplicação "Portal LOA"</h5>
-<hr>
-
 </ul>
+<hr>
