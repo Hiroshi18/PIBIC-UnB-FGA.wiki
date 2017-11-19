@@ -71,19 +71,19 @@
 
 <h4>24/10 (Orçamento Público)</h4>
 <ul>
-     <h5>Estudar o Bootstrap (Dspace)</h5>  
+     <li>Estudar o Bootstrap (Dspace)</li>  
 </ul>
 <hr>
 <h4>07/11 (Orçamento Público)</h4>
 <ul>
-     <h5>Apresentação dos resultados sobre bootstrap (Dspace)</h5>
-     <h5>Estudar a aplicação do Guilherme (Portal LOA)</h5>
+     <li>Apresentação dos resultados sobre bootstrap (Dspace)</li>
+     <li>Estudar a aplicação do Guilherme (Portal LOA)</li>
 </ul>
 <hr>
 
 <h4>14/11 (Orçamento Público)</h4>
 <ul>
-     <h5>Discussão sobre possíveis visualizações</h5>
-     <h5>Estudar como pode ser feita a visualização a partir da aplicação "Portal LOA"</h5>
+     <li>Discussão sobre possíveis visualizações</li>
+     <li><a>Estudar como pode ser feita a visualização a partir da aplicação "Portal LOA"</a></li>
 </ul>
 <hr>
