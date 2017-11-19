@@ -22,7 +22,7 @@
 
 <hr>
 
-<h4>26/09</h4>
+<h4>26/09 (Orçamento Público)</h4>
 <ul>
      <li>Apresentação sobre HTML, XML e RDF</li>
      <li>Agenda de atividades*</li>
@@ -50,7 +50,7 @@
      <h5>Como o google funciona LOD/Schema.org</h5>  
 <hr>
 
-<h4>10/10</h4>
+<h4>10/10 (Orçamento Público)</h4>
 <ul>
      <li>Discussão sobre Thejit, endpoint do SIOP e aplicação gastospublicos.com</li>
      <li>Agenda de atividades</li>
@@ -63,6 +63,23 @@
      <h5>Modelos conceituais</h5>
      <h5>Modelos Dominio X Modelos de eventos</h5>?
      <h5>LRM X FRBR X RISM</h5>?  
+<hr>
+
+<h4>24/10 (Orçamento Público)</h4>
+<ul>
+     <h5>Estudar o Bootstrap (Dspace)</h5>  
+<hr>
+
+<h4>07/11 (Orçamento Público)</h4>
+<ul>
+     <h5>Apresentação dos resultados sobre bootstrap (Dspace)</h5>
+     <h5>Estudar a aplicação do Guilherme (Portal LOA)</h5>
+<hr>
+
+<h4>14/11 (Orçamento Público)</h4>
+<ul>
+     <h5>Discussão sobre possíveis visualizações</h5>
+     <h5>Estudar como pode ser feita a visualização a partir da aplicação "Portal LOA"</h5>
 <hr>
 
 </ul>
