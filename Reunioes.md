@@ -95,7 +95,7 @@
      <li>PRÓXIMAS ATIVIDADES:</li>
      <li> (a) Gerar versão 1.0 com forms de cadastro simples para testes iniciais - 13/Dez/2017</li>
      <li> => Obs.: Nessa versão, considerar cadastro de Obra, Expressão, Manifestação e Item, de acordo com a base disponível. Fazer registro de cada um em separado</li>
-     <li> (b) Gerar versão 1.1, mais otimizada com (i) uso de bootstrap para consulta, (ii) para forms de input de dados, (iii) tela de login (controle de sessão), e (iv) migração do banco MySQL para Postgres  - Jan/18</li>
+     <li> (b) Gerar versão 1.1, mais otimizada com (i) uso de bootstrap para consulta e para forms de input de dados, (ii) montar tela de login (controle de sessão), e (iii) fazer migração do banco MySQL para Postgres  - Jan/18</li>
      <li> (favor enviar e-mail quando a versão 1.1 estiver mais funcional para que possamos realizar testes.</li>
     
 </ul>
