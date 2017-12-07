@@ -87,15 +87,31 @@
      <li><a>Estudar como pode ser feita a visualização a partir da aplicação "Portal LOA"</a></li>
 </ul>
 <hr>
-<h4>07/12</h4>
+<h4>07/12 - atividades Hiroshi</h4>
 
 <ul>
-     <li><a href="">ATIVIDADES REALIZADAS:</a></li>
-     <li><a href="">Já implementadas todas as classes do backend da aplicação em jango/python</a></li>
-     <li><a href="">PRÓXIMAS ATIVIDADES:</a></li>
-     <li><a href="">a) Gerar versão 1.0 com forms de cadastro simples para testes iniciais - 13/12</a></li>
-     <li><a href="">Obs.: Nessa versão, considerar cadastro de Obra, Expressão, Manifestação e Item, de acordo com a base disponível. Fazer registro de cada um em separado</a></li>
-     <li><a href="">b) Gerar versão 1.1, mais otimizada com (i) uso de bootstrap para consulta e forms de input de dados, tela de login (controle de sessão) e migração do banco MySQL para Postgres  - Jan/18</a></li>
+     <li>ATIVIDADES REALIZADAS:</li>
+     <li> => Já implementadas todas as classes do backend da aplicação em jango/python</li>
+     <li>PRÓXIMAS ATIVIDADES:</li>
+     <li> (a) Gerar versão 1.0 com forms de cadastro simples para testes iniciais - 13/Dez/2017</li>
+     <li> => Obs.: Nessa versão, considerar cadastro de Obra, Expressão, Manifestação e Item, de acordo com a base disponível. Fazer registro de cada um em separado</li>
+     <li> (b) Gerar versão 1.1, mais otimizada com (i) uso de bootstrap para consulta, (ii) para forms de input de dados, (iii) tela de login (controle de sessão), e (iv) migração do banco MySQL para Postgres  - Jan/18</li>
+     <li> (favor enviar e-mail quando a versão 1.1 estiver mais funcional para que possamos realizar testes.</li>
+    
+</ul>
+
+<hr>
+<h4>07/12 - atividades Matheus</h4>
+
+<ul>
+     <li>ATIVIDADES REALIZADAS:</li>
+     <li> => Foi testada a interface chat.js e highcharts</li>
+     <li>PRÓXIMAS ATIVIDADES:</li>
+     <li> (a) Evoluir um pouco mais nessas duas interfaces para a reunião do dia 12/Dez/2017</li>
+     <li> (b) Preparar palestra com levantamento sobre soluções de visualização de grandes volumes de dados (incluir algo sobre D3 e outros ambientes que facilitem a construção de interfaces gráficas - 16/jan/2018</li>
+     <li> (c) Estudar SPARQL para conseguir recuperar dados em bancos de triplas RDF (dê uma olhada em SQL para ver como funcionam consultas a bancos de dados tradicionais) </li>
+     <li> (favor enviar e-mail um pouco antes do dia 16/01/18 para confirmar local/horário da reunião</li>
+    
 </ul>
 
 <hr>
